@@ -12,7 +12,7 @@ export const initMongoConnection = async () => {
         console.log("You successfully connected to MongoDB!");
         return mongoose
 
-    } catch (error) {
-        console.dir(err);
+    } catch (err) {
+        throw err
     }
 }
